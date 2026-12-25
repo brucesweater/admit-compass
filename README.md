@@ -27,7 +27,7 @@ breakdown of what helps and hurts your odds at that college.
 ## Install it on your phone
 
 Once the site is published (see [Deploying to GitHub Pages](#deploying-to-github-pages)), open
-**https://brucesweater.github.io/Bruce-the-frist/** on your phone and add it to your home screen:
+**https://brucesweater.github.io/admit-compass/** on your phone and add it to your home screen:
 
 - **iPhone**: in Safari, tap the Share button, then **Add to Home Screen**.
 - **Android**: in Chrome, open the ⋮ menu and tap **Install app** (or **Add to Home screen**).
@@ -102,3 +102,7 @@ src/
   fonts/        Geist, Geist Mono and Bricolage Grotesque (SIL Open Font License)
 scripts/        data build, model calibration and single-file preview helpers
 ```
+
+## License
+
+[MIT](LICENSE). The fonts in `src/fonts` keep their own license, and the college data comes from the U.S. Department of Education (public domain).

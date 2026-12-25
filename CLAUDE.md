@@ -60,8 +60,7 @@ to a 99% estimate.
 
 ## Status and next steps
 
-- PR https://github.com/brucesweater/Bruce-the-frist/pull/8 (branch `brucehandsomegao/intelligent-davinci-q1btlx`)
-  holds all of this. Turn on GitHub Pages (Settings → Pages → Source: GitHub Actions), then merge; the site deploys to
-  https://brucesweater.github.io/Bruce-the-frist/ and can be added to a phone home screen.
+- Lives in https://github.com/brucesweater/admit-compass since December 2026. Every push to `main` publishes
+  https://brucesweater.github.io/admit-compass/, which can be added to a phone home screen.
 - Ideas: native iOS build with Capacitor (needs Xcode on the Mac); intended-major selectivity; editing a listed
   college's numbers; sharing or exporting a list; side-by-side compare; refreshing data when NCES publishes `ADM2024`.
